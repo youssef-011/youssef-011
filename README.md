@@ -1,17 +1,15 @@
 # Hi, I'm Yossef Zenhome
 
-<h3 align="center">Building mobile apps and turning ideas into real products</h3>
+<h3 align="center">Software Engineering student building practical software through hands-on projects</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Building+Real+Apps+with+Flutter;Turning+Ideas+into+Products;Focus+Island+in+Progress;Problem+Solver+and+Software+Explorer&center=true&width=600&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Learning+Software+Engineering+through+Projects;Building+Practical+Software+with+Flutter+and+Python;Turning+Ideas+into+Working+Applications;Problem+Solver+and+Software+Explorer&center=true&width=600&height=45">
 </p>
 
 ## About Me
-I'm a student at **AASTMT (Arab Academy for Science, Technology & Maritime Transport)** with a growing interest in building real-world software applications.
+I'm a **Software Engineering student** at **AASTMT (Arab Academy for Science, Technology & Maritime Transport)**, building my engineering foundations through coursework and hands-on projects.
 
-I enjoy turning ideas into working products, exploring how systems are designed, and improving user experiences through clean and functional implementations.
-
-Currently focused on developing mobile applications with Flutter while continuing to strengthen my programming, problem-solving, and software engineering skills through hands-on projects.
+I enjoy solving problems, building practical applications, and learning how software moves from an idea to a working implementation. My interests span mobile, web, and data-focused projects, and I keep learning by putting ideas into practice.
 
 ## 🌐Connect With Me
 <p align="left">
@@ -49,6 +47,8 @@ Currently focused on developing mobile applications with Flutter while continuin
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ## Projects
 
@@ -58,6 +58,13 @@ A productivity app built with Flutter, designed around a calm island concept to 
 - Tech Stack: Dart, Flutter
 - Status: In Progress
 - Code: [Focus Island](https://github.com/youssef-011/focus-island)
+
+### Customer Churn Prediction
+An academic machine-learning project for binary churn classification. It explores customer data and feature associations, compares Logistic Regression, Decision Tree, and Random Forest with stratified five-fold cross-validation, and documents a separate training-only hyperparameter search. The saved Logistic Regression preprocessing Pipeline is used through a reusable inference API and Streamlit dashboard.
+
+- Tech Stack: Python, pandas, scikit-learn, Streamlit
+- Status: Completed
+- Code: [Customer Churn Prediction](https://github.com/youssef-011/Customer-Churn-Prediction)
 
 ## 📊 GitHub Stats
 <p align="center">

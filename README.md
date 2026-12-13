@@ -1,4 +1,4 @@
-# Hi, I'm Yossef Zenhome
+# Hi, I'm Youssef Zenhom
 
 I'm a software engineering student at AASTMT. I build web and mobile applications and explore how machine learning models work in everyday software.
 
@@ -10,7 +10,7 @@ I built a commerce platform around a fictional fragrance house. Guest checkout u
 
 ### [Cafe Finder](https://github.com/youssef-011/cafe-finder) · Next.js / FastAPI / PostGIS
 
-A map and a searchable catalogue share the same 34 cafés in Cairo. The [architecture notes](https://github.com/youssef-011/cafe-finder/blob/main/docs/architecture.md) explain how the web app and API work together on location search, favorites and reviews.
+The Next.js frontend pairs a Leaflet map with a nearby list and offers a separate search page. Both use a Cairo demo catalogue with 24 OpenStreetMap entries and 10 sample cafés. The [architecture notes](https://github.com/youssef-011/cafe-finder/blob/main/docs/architecture.md) explain how the web app and API work together on location search, favorites and reviews.
 
 ### [Customer Churn Prediction](https://github.com/youssef-011/Customer-Churn-Prediction) · scikit-learn / Streamlit
 
@@ -61,12 +61,12 @@ A focus timer that turns completed sessions into visible growth on a virtual isl
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img alt="GitHub activity summary" src="https://github-stats-extended.vercel.app/api?username=youssef-011&show_icons=true&theme=tokyonight&hide_border=true" width="32%" />
+  <img alt="GitHub activity summary" src="https://github-stats-extended.vercel.app/api?username=youssef-011&custom_title=GitHub%20Stats&show_icons=true&theme=tokyonight&hide_border=true" width="32%" />
   <img alt="Languages used in my public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=youssef-011&layout=compact&theme=tokyonight&hide_border=true" width="32%" />
   <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=youssef-011&theme=tokyonight&hide_border=true" width="32%" />
 </p>
 <p align="center">
-  Modified by Yossef | © 2026
+  Modified by Youssef Zenhom | © 2026
   <br/>
   <i>Build. Improve. Repeat.</i>
 </p>

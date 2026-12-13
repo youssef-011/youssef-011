@@ -1,26 +1,35 @@
-# Hi, I'm Yossef Zenhome
+# Hi, I'm Youssef Zenhom
 
-<h3 align="center">Software Engineering student building practical software through hands-on projects</h3>
+I'm a software engineering student at AASTMT. I build web and mobile applications and explore how machine learning models work in everyday software.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Learning+Software+Engineering+through+Projects;Building+Practical+Software+with+Flutter+and+Python;Turning+Ideas+into+Working+Applications;Problem+Solver+and+Software+Explorer&center=true&width=600&height=45">
-</p>
+## Selected projects
 
-## About Me
-I'm a **Software Engineering student** at **AASTMT (Arab Academy for Science, Technology & Maritime Transport)**, building my engineering foundations through coursework and hands-on projects.
+### [NOIRÉ](https://github.com/youssef-011/noire) · Django / SQLite
 
-I enjoy solving problems, building practical applications, and learning how software moves from an idea to a working implementation. My interests span mobile, web, and data-focused projects, and I keep learning by putting ideas into practice.
+I built a commerce platform around a fictional fragrance house. Guest checkout uses simulated payments. The [transaction tests](https://github.com/youssef-011/noire/blob/main/tests/checkout_races.py) cover what happens when two shoppers try to buy the last unit or a checkout request arrives twice.
 
-## 🌐Connect With Me
+### [Cafe Finder](https://github.com/youssef-011/cafe-finder) · Next.js / FastAPI / PostGIS
+
+The Next.js frontend pairs a Leaflet map with a nearby list and offers a separate search page. Both use a Cairo demo catalogue with 24 OpenStreetMap entries and 10 sample cafés. The [architecture notes](https://github.com/youssef-011/cafe-finder/blob/main/docs/architecture.md) explain how the web app and API work together on location search, favorites and reviews.
+
+### [Customer Churn Prediction](https://github.com/youssef-011/Customer-Churn-Prediction) · scikit-learn / Streamlit
+
+I compared three classifiers with stratified five-fold cross-validation. The saved logistic regression pipeline reached a [held-out ROC AUC of 0.8487](https://github.com/youssef-011/Customer-Churn-Prediction#model-results). The Streamlit dashboard uses the same pipeline for preprocessing and prediction.
+
+### [Focus Island](https://github.com/youssef-011/focus-island) · Flutter / Dart
+
+A focus timer that turns completed sessions into visible growth on a virtual island. [Browse the release history](https://github.com/youssef-011/focus-island/releases).
+
+## Connect with me
 <p align="left">
   <a href="https://discord.com/users/1275239739229732875">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+    <img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/yossef-zanhome-081b1732b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:yossefzanhome@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -50,30 +59,14 @@ I enjoy solving problems, building practical applications, and learning how soft
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-## Projects
-
-### 🌴 Focus Island
-A productivity app built with Flutter, designed around a calm island concept to improve focus and user engagement.
-
-- Tech Stack: Dart, Flutter
-- Status: In Progress
-- Code: [Focus Island](https://github.com/youssef-011/focus-island)
-
-### Customer Churn Prediction
-An academic machine-learning project for binary churn classification. It explores customer data and feature associations, compares Logistic Regression, Decision Tree, and Random Forest with stratified five-fold cross-validation, and documents a separate training-only hyperparameter search. The saved Logistic Regression preprocessing Pipeline is used through a reusable inference API and Streamlit dashboard.
-
-- Tech Stack: Python, pandas, scikit-learn, Streamlit
-- Status: Completed
-- Code: [Customer Churn Prediction](https://github.com/youssef-011/Customer-Churn-Prediction)
-
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=youssef-011&show_icons=true&theme=tokyonight&hide_border=true" width="32%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=youssef-011&layout=compact&theme=tokyonight&hide_border=true" width="32%" />
-  <img src="https://streak-stats.demolab.com/?user=youssef-011&theme=tokyonight&hide_border=true" width="32%" />
+  <img alt="GitHub activity summary" src="https://github-stats-extended.vercel.app/api?username=youssef-011&custom_title=GitHub%20Stats&show_icons=true&theme=tokyonight&hide_border=true" width="32%" />
+  <img alt="Languages used in my public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=youssef-011&layout=compact&theme=tokyonight&hide_border=true" width="32%" />
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=youssef-011&theme=tokyonight&hide_border=true" width="32%" />
 </p>
 <p align="center">
-  Modified by Yossef | © 2026
+  Modified by Youssef Zenhom | © 2026
   <br/>
   <i>Build. Improve. Repeat.</i>
 </p>

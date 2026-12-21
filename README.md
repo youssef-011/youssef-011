@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/profile-banner.gif" alt="Youssef Zenhom — Software engineering. Animated text: Backend systems and APIs, full-stack product engineering, mobile applications and software quality.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.gif">
+    <img src="assets/profile-banner-light.gif" alt="Youssef Zenhom — Software engineering. Animated text: Backend systems and APIs, full-stack product engineering, mobile applications and software quality.">
+  </picture>
 </p>
 
 <div align="center">

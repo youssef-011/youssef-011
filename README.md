@@ -8,9 +8,9 @@
 
 I build practical software with an emphasis on architecture, secure access, reliable data flows, automated testing, and reproducible releases.
 
-  <a href="https://www.linkedin.com/in/yossef-zanhome-081b1732b"><img src="https://img.shields.io/badge/LinkedIn-522B35?style=for-the-badge&logo=linkedin&logoColor=F5E3C9" alt="LinkedIn"></a>
-  <a href="mailto:yossefzanhome@gmail.com"><img src="https://img.shields.io/badge/Email-522B35?style=for-the-badge&logo=gmail&logoColor=F5E3C9" alt="Email"></a>
-  <a href="https://discord.com/users/1103120801160495146"><img src="https://img.shields.io/badge/Discord-522B35?style=for-the-badge&logo=discord&logoColor=F5E3C9" alt="Discord"></a>
+  <a href="https://www.linkedin.com/in/yossef-zanhome-081b1732b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:yossefzanhome@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://discord.com/users/1103120801160495146"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 
 </div>
 
@@ -20,58 +20,58 @@ I build practical software with an emphasis on architecture, secure access, reli
 
 **Programming languages**
 
-![Python](https://img.shields.io/badge/Python-482630?style=for-the-badge&logo=python&logoColor=F0DEC0)
-![Java](https://img.shields.io/badge/Java-482630?style=for-the-badge&logo=openjdk&logoColor=F0DEC0)
-![TypeScript](https://img.shields.io/badge/TypeScript-482630?style=for-the-badge&logo=typescript&logoColor=F0DEC0)
-![JavaScript](https://img.shields.io/badge/JavaScript-482630?style=for-the-badge&logo=javascript&logoColor=F0DEC0)
-![Dart](https://img.shields.io/badge/Dart-482630?style=for-the-badge&logo=dart&logoColor=F0DEC0)
-![PHP](https://img.shields.io/badge/PHP-482630?style=for-the-badge&logo=php&logoColor=F0DEC0)
-![C](https://img.shields.io/badge/C-482630?style=for-the-badge&logo=c&logoColor=F0DEC0)
-![C++](https://img.shields.io/badge/C%2B%2B-482630?style=for-the-badge&logo=cplusplus&logoColor=F0DEC0)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **Backend & API engineering**
 
-![Django](https://img.shields.io/badge/Django-382925?style=for-the-badge&logo=django&logoColor=F0DEC0)
-![FastAPI](https://img.shields.io/badge/FastAPI-382925?style=for-the-badge&logo=fastapi&logoColor=F0DEC0)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-382925?style=for-the-badge&logo=springboot&logoColor=F0DEC0)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-382925?style=for-the-badge&logo=springsecurity&logoColor=F0DEC0)
-![Node.js](https://img.shields.io/badge/Node.js-382925?style=for-the-badge&logo=nodedotjs&logoColor=F0DEC0)
-![Express](https://img.shields.io/badge/Express-382925?style=for-the-badge&logo=express&logoColor=F0DEC0)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-202020?style=for-the-badge&logo=express&logoColor=white)
 
 **Web & mobile development**
 
-![Next.js](https://img.shields.io/badge/Next.js-482630?style=for-the-badge&logo=nextdotjs&logoColor=F0DEC0)
-![Flutter](https://img.shields.io/badge/Flutter-482630?style=for-the-badge&logo=flutter&logoColor=F0DEC0)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-482630?style=for-the-badge&logo=thymeleaf&logoColor=F0DEC0)
-![Leaflet](https://img.shields.io/badge/Leaflet-482630?style=for-the-badge&logo=leaflet&logoColor=F0DEC0)
-![HTML5](https://img.shields.io/badge/HTML5-482630?style=for-the-badge&logo=html5&logoColor=F0DEC0)
-![CSS3](https://img.shields.io/badge/CSS3-482630?style=for-the-badge&logo=css&logoColor=F0DEC0)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
 **Databases & cloud**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-382925?style=for-the-badge&logo=postgresql&logoColor=F0DEC0)
-![PostGIS](https://img.shields.io/badge/PostGIS-382925?style=for-the-badge)
-![Redis](https://img.shields.io/badge/Redis-382925?style=for-the-badge&logo=redis&logoColor=F0DEC0)
-![SQLite](https://img.shields.io/badge/SQLite-382925?style=for-the-badge&logo=sqlite&logoColor=F0DEC0)
-![MySQL](https://img.shields.io/badge/MySQL-382925?style=for-the-badge&logo=mysql&logoColor=F0DEC0)
-![Firebase](https://img.shields.io/badge/Firebase-382925?style=for-the-badge&logo=firebase&logoColor=F0DEC0)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-382925?style=for-the-badge&logo=cloudflare&logoColor=F0DEC0)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 **Testing, tooling & delivery**
 
-![Git](https://img.shields.io/badge/Git-482630?style=for-the-badge&logo=git&logoColor=F0DEC0)
-![Linux](https://img.shields.io/badge/Linux-482630?style=for-the-badge&logo=linux&logoColor=F0DEC0)
-![Docker](https://img.shields.io/badge/Docker-482630?style=for-the-badge&logo=docker&logoColor=F0DEC0)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-482630?style=for-the-badge&logo=githubactions&logoColor=F0DEC0)
-![pytest](https://img.shields.io/badge/pytest-482630?style=for-the-badge&logo=pytest&logoColor=F0DEC0)
-![Playwright](https://img.shields.io/badge/Playwright-482630?style=for-the-badge&logo=playwright&logoColor=F0DEC0)
-![MockMvc](https://img.shields.io/badge/MockMvc-482630?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![MockMvc](https://img.shields.io/badge/MockMvc-6DB33F?style=for-the-badge)
 
 **Applied machine learning**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-382925?style=for-the-badge&logo=scikitlearn&logoColor=F0DEC0)
-![pandas](https://img.shields.io/badge/pandas-382925?style=for-the-badge&logo=pandas&logoColor=F0DEC0)
-![Streamlit](https://img.shields.io/badge/Streamlit-382925?style=for-the-badge&logo=streamlit&logoColor=F0DEC0)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ## Selected engineering work
 
@@ -139,12 +139,16 @@ A Java web application for customers, technicians, and administrators, with requ
 
 ---
 
-## How I approach engineering
-
-- Define the requirements and service boundaries before implementation.
-- Build for correctness, not just the happy path: validate inputs, isolate accounts, handle failures, and test important state transitions.
-- Document what was actually measured, including constraints and known limitations.
-- Keep credentials and private environments separate from public examples.
-
 These portfolio projects have local or recorded demonstrations; public production hosting is not claimed. The WatchVault preview includes archived catalog imagery subject to [third-party notices](https://github.com/youssef-011/watchvault-portfolio/blob/main/docs/THIRD_PARTY_NOTICES.md).
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=youssef-011&custom_title=GitHub%20Stats&show_icons=true&theme=github_dark&hide_border=true" width="390" alt="GitHub activity summary">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=youssef-011&layout=compact&theme=github_dark&hide_border=true" width="310" alt="Languages used in my public repositories">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=youssef-011&theme=github-dark-blue&hide_border=true" width="480" alt="GitHub contribution streak">
+</p>
 

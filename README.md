@@ -125,7 +125,7 @@ A film and series watch journal with catalog discovery, personal libraries, half
 
 `Flutter` · `Dart` · `Firebase Auth` · `Firestore` · `Cloudflare Workers`
 
-[Desktop & mobile showcase](https://github.com/youssef-011/watchvault-portfolio#readme) · [Architecture](https://github.com/youssef-011/watchvault-portfolio/blob/main/docs/ARCHITECTURE.md) · [CI](https://github.com/youssef-011/watchvault-portfolio/actions/workflows/verify.yml)
+[Live fixture demo](https://youssef-011.github.io/watchvault-portfolio/) · [Desktop & mobile showcase](https://github.com/youssef-011/watchvault-portfolio#readme) · [Architecture](https://github.com/youssef-011/watchvault-portfolio/blob/main/docs/ARCHITECTURE.md) · [CI](https://github.com/youssef-011/watchvault-portfolio/actions/workflows/verify.yml)
 
 ### [Customer Churn Prediction](https://github.com/youssef-011/Customer-Churn-Prediction) — Applied Machine Learning
 

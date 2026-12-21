@@ -34,7 +34,7 @@ jobs:
           Images().feed(text)
           if re.search(r"!\[\s*\]\(", text):
               raise SystemExit("Missing Markdown image label")
-          for project in ("noire", "cafe-finder", "Customer-Churn-Prediction", "focus-island"):
+          for project in ("noire", "cafe-finder", "watchvault-portfolio", "Customer-Churn-Prediction", "FIXNOW-Advanced-Programming-Project"):
               url = f"https://github.com/youssef-011/{project}"
               if f"]({url})" not in text:
                   raise SystemExit(f"Missing featured project link for {project}")

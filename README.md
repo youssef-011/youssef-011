@@ -1,21 +1,28 @@
+# Hi, I'm Youssef Zenhom
+
+<h3 align="center">Software engineering student at AASTMT · Backend, full-stack and mobile</h3>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.gif">
-    <img src="assets/profile-banner-light.gif" alt="Youssef Zenhom — Software engineering. Animated text: Backend systems and APIs, full-stack product engineering, mobile applications and software quality.">
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;color=36BCF7&amp;center=true&amp;width=600&amp;height=45&amp;lines=Backend+systems+%26+APIs;Full-stack+product+engineering;Mobile+applications+%26+software+quality" alt="Backend systems and APIs; Full-stack product engineering; Mobile applications and software quality">
 </p>
 
-<div align="center">
-
-**Software engineering student at AASTMT · Backend, full-stack and mobile**
+## About Me
 
 I build practical software with an emphasis on architecture, secure access, reliable data flows, automated testing, and reproducible releases.
 
-  <a href="https://www.linkedin.com/in/yossef-zanhome-081b1732b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:yossefzanhome@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://discord.com/users/1103120801160495146"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+## Connect With Me
 
-</div>
+<p align="left">
+  <a href="https://discord.com/users/1103120801160495146">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+  </a>
+  <a href="https://www.linkedin.com/in/yossef-zanhome-081b1732b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:yossefzanhome@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
 ---
 

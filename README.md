@@ -1,4 +1,4 @@
-# Hi, I'm Youssef Zenhom
+# Hi, I'm Youssef Zenhome
 
 <h3 align="center">Software engineering student at AASTMT · Backend, full-stack and mobile</h3>
 
